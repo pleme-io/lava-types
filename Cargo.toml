@@ -1,7 +1,10 @@
 [package]
 authors = ["pleme-io"]
+categories = ["config", "data-structures"]
 description = "Typed constraint validators for lava architectures. Pangea Dry::Struct analog: CIDR / port / protocol / enum / regex / length / range / IPv4 / IPv6 / hostname. Validated at composition time (not apply time) — invalid CIDR fails the plan, not the cloud API. Pangea Types::String.constrained(...) → lava (:type :cidr-block) etc."
 edition = "2024"
+homepage = "https://github.com/pleme-io/lava-types"
+keywords = ["validation", "types", "infrastructure", "iac", "pleme-io"]
 license = "MIT"
 name = "lava-types"
 readme = "README.md"
